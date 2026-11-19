@@ -1,0 +1,20 @@
+{
+  "rows": 180519,
+  "orders": 65752,
+  "late_rate": 0.5482913155955883,
+  "test_quarters": [
+    "2016Q1",
+    "2016Q2",
+    "2016Q3",
+    "2016Q4",
+    "2017Q1",
+    "2017Q2",
+    "2017Q3",
+    "2017Q4",
+    "2018Q1"
+  ],
+  "leaky_demo_pooled_auc": 0.9935333893197447,
+  "best_model_pooled_auc": "rf",
+  "pooled_test_rows": 117869,
+  "pooled_test_orders": 44848
+}

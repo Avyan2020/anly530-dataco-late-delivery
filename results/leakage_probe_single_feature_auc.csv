@@ -1,0 +1,30 @@
+field,group,single_feature_auc
+Days for shipping (real),excluded: post-placement,0.8382524211504147
+Days for shipment (scheduled),candidate,0.7255647980383353
+Shipping Mode,candidate,0.7255647980383353
+Type,candidate,0.5395761512737131
+order_hour,candidate,0.5241537037063395
+Order Region,candidate,0.5062949522011347
+Order Item Discount Rate,candidate,0.5051970548409276
+Latitude,candidate,0.5049016853495762
+Order Item Discount,candidate,0.5035114403729128
+Market,candidate,0.503179021614695
+Sales per customer,excluded: derived money,0.5031534621935643
+Order Item Total,excluded: derived money,0.5031534621935643
+Order Item Quantity,candidate,0.5015720015924081
+Order Item Profit Ratio,excluded: profit/cost,0.5009610300173257
+order_month,candidate,0.5006855755117907
+Benefit per order,excluded: profit/cost,0.5000707023838836
+Order Profit Per Order,excluded: profit/cost,0.5000707023838836
+Order Country,candidate,0.4997688483153752
+Sales,excluded: derived money,0.49974667581900717
+Order State,candidate,0.4992165179819874
+Department Name,candidate,0.49769149580356076
+Category Name,candidate,0.49722062562325353
+Customer State,candidate,0.496779298124814
+Product Price,candidate,0.4965264114765141
+Longitude,candidate,0.49640380282330887
+Product Name,candidate,0.4962374738475376
+order_dom,candidate,0.49615100183653027
+order_dow,candidate,0.495939606993375
+Customer Segment,candidate,0.4943080238593431
