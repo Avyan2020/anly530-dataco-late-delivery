@@ -1,0 +1,163 @@
+test_quarter,model,group,auc_drop
+2016Q1,rf,Shipping mode (+ scheduled days),0.24610104306995859
+2016Q1,rf,Payment type,0.002330084200196869
+2016Q1,rf,Order hour,0.043835650211748955
+2016Q1,rf,Other order-time parts,0.00045244265359660013
+2016Q1,rf,Customer segment,0.002170906318673486
+2016Q1,rf,Market and region,0.0004405574473457981
+2016Q1,rf,Country and state,-0.00042747635243515586
+2016Q1,rf,"Product, category, department",0.00046655527332217783
+2016Q1,rf,"Price, quantity, discount",-0.00021754971708713247
+2016Q1,hgb,Shipping mode (+ scheduled days),0.25027833033312635
+2016Q1,hgb,Payment type,0.004507196670917961
+2016Q1,hgb,Order hour,0.04373079458073137
+2016Q1,hgb,Other order-time parts,0.0008509456277035662
+2016Q1,hgb,Customer segment,-0.0005796262626898141
+2016Q1,hgb,Market and region,0.00020507506808487008
+2016Q1,hgb,Country and state,-0.00445657544076572
+2016Q1,hgb,"Product, category, department",-0.00010558109901944353
+2016Q1,hgb,"Price, quantity, discount",0.00011209614174012561
+2016Q2,rf,Shipping mode (+ scheduled days),0.2582311345245307
+2016Q2,rf,Payment type,0.0069692802152644395
+2016Q2,rf,Order hour,0.04047899902716012
+2016Q2,rf,Other order-time parts,-0.00459553328552087
+2016Q2,rf,Customer segment,-0.0014337216278209608
+2016Q2,rf,Market and region,6.995531863092837e-05
+2016Q2,rf,Country and state,-0.0017452872374783175
+2016Q2,rf,"Product, category, department",-0.0005905941251870273
+2016Q2,rf,"Price, quantity, discount",-0.0014381044525433317
+2016Q2,hgb,Shipping mode (+ scheduled days),0.2587639167001012
+2016Q2,hgb,Payment type,0.015124873301540664
+2016Q2,hgb,Order hour,0.044992705428119284
+2016Q2,hgb,Other order-time parts,-0.0006635987346615598
+2016Q2,hgb,Customer segment,0.0003515801198648398
+2016Q2,hgb,Market and region,-1.5087902419663735e-05
+2016Q2,hgb,Country and state,0.0010747461990575264
+2016Q2,hgb,"Product, category, department",-1.4784955232845695e-05
+2016Q2,hgb,"Price, quantity, discount",-0.00019821806124927419
+2016Q3,rf,Shipping mode (+ scheduled days),0.2527726167059138
+2016Q3,rf,Payment type,0.011665343374651749
+2016Q3,rf,Order hour,0.04521756028399012
+2016Q3,rf,Other order-time parts,0.0018028388458313227
+2016Q3,rf,Customer segment,0.0005710480913677651
+2016Q3,rf,Market and region,0.0023707574940753373
+2016Q3,rf,Country and state,0.00306394527711662
+2016Q3,rf,"Product, category, department",-0.00045471023668804583
+2016Q3,rf,"Price, quantity, discount",-0.00030878785268462217
+2016Q3,hgb,Shipping mode (+ scheduled days),0.24411822509170286
+2016Q3,hgb,Payment type,0.010309727223326867
+2016Q3,hgb,Order hour,0.047735240293376134
+2016Q3,hgb,Other order-time parts,0.0003642843861542862
+2016Q3,hgb,Customer segment,0.00022019557621488772
+2016Q3,hgb,Market and region,0.0001894119647321372
+2016Q3,hgb,Country and state,-0.0026631641638112193
+2016Q3,hgb,"Product, category, department",-0.00070752030992464
+2016Q3,hgb,"Price, quantity, discount",-0.00016401346886511328
+2016Q4,rf,Shipping mode (+ scheduled days),0.25834704627950933
+2016Q4,rf,Payment type,0.014866346623076029
+2016Q4,rf,Order hour,0.041341934478099675
+2016Q4,rf,Other order-time parts,0.0003419148041652331
+2016Q4,rf,Customer segment,-0.0009237286468311012
+2016Q4,rf,Market and region,0.0004191831125789358
+2016Q4,rf,Country and state,0.0038357436041535817
+2016Q4,rf,"Product, category, department",0.0008041934563638442
+2016Q4,rf,"Price, quantity, discount",0.00015460611713942937
+2016Q4,hgb,Shipping mode (+ scheduled days),0.26487499139265364
+2016Q4,hgb,Payment type,0.009804558707234326
+2016Q4,hgb,Order hour,0.04459257366712307
+2016Q4,hgb,Other order-time parts,0.002062266719529656
+2016Q4,hgb,Customer segment,-0.00015724980208449887
+2016Q4,hgb,Market and region,-0.0017295526874380924
+2016Q4,hgb,Country and state,0.00591329504614609
+2016Q4,hgb,"Product, category, department",-3.520458111842354e-05
+2016Q4,hgb,"Price, quantity, discount",1.629782316466451e-05
+2017Q1,rf,Shipping mode (+ scheduled days),0.24669942186505264
+2017Q1,rf,Payment type,0.005708668617944575
+2017Q1,rf,Order hour,0.04404176176012083
+2017Q1,rf,Other order-time parts,0.0007081875615672454
+2017Q1,rf,Customer segment,-0.001060295664754074
+2017Q1,rf,Market and region,0.0023624788787939277
+2017Q1,rf,Country and state,-6.570991945442639e-05
+2017Q1,rf,"Product, category, department",-0.0002825728755474488
+2017Q1,rf,"Price, quantity, discount",0.0003184498849127711
+2017Q1,hgb,Shipping mode (+ scheduled days),0.2505099652592364
+2017Q1,hgb,Payment type,0.008146336428766054
+2017Q1,hgb,Order hour,0.0450513847301068
+2017Q1,hgb,Other order-time parts,0.0003005310404043208
+2017Q1,hgb,Customer segment,7.743300048553466e-05
+2017Q1,hgb,Market and region,-0.0004698500780272082
+2017Q1,hgb,Country and state,0.0016362825976361517
+2017Q1,hgb,"Product, category, department",-0.00034569326919657123
+2017Q1,hgb,"Price, quantity, discount",6.060950854129092e-06
+2017Q2,rf,Shipping mode (+ scheduled days),0.23971341797879153
+2017Q2,rf,Payment type,0.008834705057320832
+2017Q2,rf,Order hour,0.04223765577746711
+2017Q2,rf,Other order-time parts,0.00035517591079011385
+2017Q2,rf,Customer segment,0.00013491706945896928
+2017Q2,rf,Market and region,0.0010091626771947155
+2017Q2,rf,Country and state,0.0013569783565291111
+2017Q2,rf,"Product, category, department",-0.001291619948632139
+2017Q2,rf,"Price, quantity, discount",0.0014216040970090882
+2017Q2,hgb,Shipping mode (+ scheduled days),0.24077835286577134
+2017Q2,hgb,Payment type,0.007627294322149147
+2017Q2,hgb,Order hour,0.03536455587141355
+2017Q2,hgb,Other order-time parts,0.00033333011742675556
+2017Q2,hgb,Customer segment,5.0243646871709714e-05
+2017Q2,hgb,Market and region,5.779123984254545e-05
+2017Q2,hgb,Country and state,-0.0007470523070004879
+2017Q2,hgb,"Product, category, department",-0.00012049582568329775
+2017Q2,hgb,"Price, quantity, discount",-1.688211143554182e-05
+2017Q3,rf,Shipping mode (+ scheduled days),0.26417659424484013
+2017Q3,rf,Payment type,0.01339798103439386
+2017Q3,rf,Order hour,0.04326815809328488
+2017Q3,rf,Other order-time parts,-0.0026812208135094107
+2017Q3,rf,Customer segment,-0.0012955240691267338
+2017Q3,rf,Market and region,-0.0014184422164480088
+2017Q3,rf,Country and state,0.002114360308201594
+2017Q3,rf,"Product, category, department",0.00029143200628030846
+2017Q3,rf,"Price, quantity, discount",0.001018009562249141
+2017Q3,hgb,Shipping mode (+ scheduled days),0.2566813066147314
+2017Q3,hgb,Payment type,0.014619185009885016
+2017Q3,hgb,Order hour,0.04542750502039291
+2017Q3,hgb,Other order-time parts,-0.00026816789806087077
+2017Q3,hgb,Customer segment,6.320010863617813e-05
+2017Q3,hgb,Market and region,-5.785841928374058e-05
+2017Q3,hgb,Country and state,0.0025805156851807696
+2017Q3,hgb,"Product, category, department",0.00031354530655155105
+2017Q3,hgb,"Price, quantity, discount",8.41599058586014e-05
+2017Q4,rf,Shipping mode (+ scheduled days),0.25309197001946543
+2017Q4,rf,Payment type,0.010899422531660577
+2017Q4,rf,Order hour,0.039635684268795525
+2017Q4,rf,Other order-time parts,0.0008125034110134285
+2017Q4,rf,Customer segment,-9.242222239554583e-05
+2017Q4,rf,Market and region,-0.0013864957651456382
+2017Q4,rf,Country and state,0.000669468245738436
+2017Q4,rf,"Product, category, department",-0.00010882757294376304
+2017Q4,rf,"Price, quantity, discount",-0.000508143551040452
+2017Q4,hgb,Shipping mode (+ scheduled days),0.2511793173035191
+2017Q4,hgb,Payment type,0.00924192986696389
+2017Q4,hgb,Order hour,0.04099365746407705
+2017Q4,hgb,Other order-time parts,-0.0007136327488481328
+2017Q4,hgb,Customer segment,0.0002403952357561412
+2017Q4,hgb,Market and region,-0.00022280415195067663
+2017Q4,hgb,Country and state,-0.005438763536850688
+2017Q4,hgb,"Product, category, department",6.289259140853283e-05
+2017Q4,hgb,"Price, quantity, discount",-0.0010321564362251918
+2018Q1,rf,Shipping mode (+ scheduled days),0.2743892175251286
+2018Q1,rf,Payment type,0.009410618958303233
+2018Q1,rf,Order hour,0.0461823089501275
+2018Q1,rf,Other order-time parts,0.0068959505602846916
+2018Q1,rf,Customer segment,0.0015488986678209304
+2018Q1,rf,Market and region,-0.0005302265185399188
+2018Q1,rf,Country and state,0.00788696917231757
+2018Q1,rf,"Product, category, department",-0.001405821670754685
+2018Q1,rf,"Price, quantity, discount",0.005350057711729954
+2018Q1,hgb,Shipping mode (+ scheduled days),0.2769667075458088
+2018Q1,hgb,Payment type,0.012382622757658926
+2018Q1,hgb,Order hour,0.053578127254364616
+2018Q1,hgb,Other order-time parts,0.0009331565911605925
+2018Q1,hgb,Customer segment,-0.0004151036406481179
+2018Q1,hgb,Market and region,-0.00016877675179135151
+2018Q1,hgb,Country and state,0.009604043428076895
+2018Q1,hgb,"Product, category, department",0.00038850214014340967
+2018Q1,hgb,"Price, quantity, discount",-0.00028329846582964

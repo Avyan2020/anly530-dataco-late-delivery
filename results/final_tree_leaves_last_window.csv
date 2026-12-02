@@ -1,0 +1,16 @@
+leaf,n_lines,late_rate,rule
+10,5014,0.0,Days for shipment (scheduled) <= 3.0 AND Shipping Mode_Same Day > 0.5 AND order_hour <= 11.5
+28,18201,0.32465249162133947,Days for shipment (scheduled) > 3.0 AND Type_TRANSFER > 0.5 AND order_month > 4.5 AND order_hour > 0.5
+24,8660,0.35427251732101617,Days for shipment (scheduled) > 3.0 AND Type_TRANSFER > 0.5 AND order_month <= 4.5 AND Order Item Discount Rate <= 0.2
+18,12964,0.37881826596729407,Days for shipment (scheduled) > 3.0 AND Type_TRANSFER <= 0.5 AND order_dom <= 17.5 AND Customer Segment_Corporate > 0.5
+21,9875,0.3878481012658228,Days for shipment (scheduled) > 3.0 AND Type_TRANSFER <= 0.5 AND order_dom > 17.5 AND Market_LATAM > 0.5
+25,1703,0.3957721667645332,Days for shipment (scheduled) > 3.0 AND Type_TRANSFER > 0.5 AND order_month <= 4.5 AND Order Item Discount Rate > 0.2
+17,29666,0.3965482370390346,Days for shipment (scheduled) > 3.0 AND Type_TRANSFER <= 0.5 AND order_dom <= 17.5 AND Customer Segment_Corporate <= 0.5
+27,920,0.40108695652173915,Days for shipment (scheduled) > 3.0 AND Type_TRANSFER > 0.5 AND order_month > 4.5 AND order_hour <= 0.5
+20,24533,0.4083071780866588,Days for shipment (scheduled) > 3.0 AND Type_TRANSFER <= 0.5 AND order_dom > 17.5 AND Market_LATAM <= 0.5
+8,9403,0.6805274912262044,Days for shipment (scheduled) <= 3.0 AND Shipping Mode_Same Day <= 0.5 AND Shipping Mode_Second Class > 0.5 AND Type_TRANSFER > 0.5
+7,25368,0.7980526647745191,Days for shipment (scheduled) <= 3.0 AND Shipping Mode_Same Day <= 0.5 AND Shipping Mode_Second Class > 0.5 AND Type_TRANSFER <= 0.5
+5,7723,0.8324485303638482,Days for shipment (scheduled) <= 3.0 AND Shipping Mode_Same Day <= 0.5 AND Shipping Mode_Second Class <= 0.5 AND Type_TRANSFER > 0.5
+13,1278,0.8442879499217527,Days for shipment (scheduled) <= 3.0 AND Shipping Mode_Same Day > 0.5 AND order_hour > 11.5 AND Type_TRANSFER > 0.5
+4,19763,1.0,Days for shipment (scheduled) <= 3.0 AND Shipping Mode_Same Day <= 0.5 AND Shipping Mode_Second Class <= 0.5 AND Type_TRANSFER <= 0.5
+12,3325,1.0,Days for shipment (scheduled) <= 3.0 AND Shipping Mode_Same Day > 0.5 AND order_hour > 11.5 AND Type_TRANSFER <= 0.5

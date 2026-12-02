@@ -1,0 +1,44 @@
+Window: all quarters before 2018Q1; max_depth=4
+|--- num__Days for shipment (scheduled) <= 3.000
+|   |--- cat__Shipping Mode_Same Day <= 0.500
+|   |   |--- cat__Shipping Mode_Second Class <= 0.500
+|   |   |   |--- cat__Type_TRANSFER <= 0.500
+|   |   |   |   |--- class: 1
+|   |   |   |--- cat__Type_TRANSFER >  0.500
+|   |   |   |   |--- class: 1
+|   |   |--- cat__Shipping Mode_Second Class >  0.500
+|   |   |   |--- cat__Type_TRANSFER <= 0.500
+|   |   |   |   |--- class: 1
+|   |   |   |--- cat__Type_TRANSFER >  0.500
+|   |   |   |   |--- class: 1
+|   |--- cat__Shipping Mode_Same Day >  0.500
+|   |   |--- num__order_hour <= 11.500
+|   |   |   |--- class: 0
+|   |   |--- num__order_hour >  11.500
+|   |   |   |--- cat__Type_TRANSFER <= 0.500
+|   |   |   |   |--- class: 1
+|   |   |   |--- cat__Type_TRANSFER >  0.500
+|   |   |   |   |--- class: 1
+|--- num__Days for shipment (scheduled) >  3.000
+|   |--- cat__Type_TRANSFER <= 0.500
+|   |   |--- num__order_dom <= 17.500
+|   |   |   |--- cat__Customer Segment_Corporate <= 0.500
+|   |   |   |   |--- class: 0
+|   |   |   |--- cat__Customer Segment_Corporate >  0.500
+|   |   |   |   |--- class: 0
+|   |   |--- num__order_dom >  17.500
+|   |   |   |--- cat__Market_LATAM <= 0.500
+|   |   |   |   |--- class: 0
+|   |   |   |--- cat__Market_LATAM >  0.500
+|   |   |   |   |--- class: 0
+|   |--- cat__Type_TRANSFER >  0.500
+|   |   |--- num__order_month <= 4.500
+|   |   |   |--- num__Order Item Discount Rate <= 0.175
+|   |   |   |   |--- class: 0
+|   |   |   |--- num__Order Item Discount Rate >  0.175
+|   |   |   |   |--- class: 0
+|   |   |--- num__order_month >  4.500
+|   |   |   |--- num__order_hour <= 0.500
+|   |   |   |   |--- class: 0
+|   |   |   |--- num__order_hour >  0.500
+|   |   |   |   |--- class: 0

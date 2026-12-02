@@ -1,58 +1,59 @@
-# Predicting Late Delivery at Order Placement (ANLY 530, KA1)
+# Predicting Late Delivery at Order Placement (ANLY 530, KA2 final research project)
 
-**Research question.** Using only information available when an order is placed, how well can a model predict late delivery, and do discrimination and calibration hold under time-ordered (rolling-origin) validation rather than a random split?
+**Research questions.**
+1. Using only information available when an order is placed, how well can late delivery be predicted, relative to transparent baselines, under time-ordered validation?
+2. How much does a random split overstate performance relative to rolling-origin validation, and does the overstatement come from time ordering or from dependence among lines of one order?
+3. After calibration, are predicted probabilities reliable enough to support a cost-based flagging threshold, and does flagging beat trivial policies?
 
-**Status.** Milestone 2 (research execution and preliminary findings). Milestone 1 materials (protocol, exploratory audit) are retained. Calibration, the cost-based threshold analysis, tuning and permutation importance are planned for the final paper.
+**Status.** Final paper. The manuscript is in `manuscript/final_paper.docx`. Milestone 1 (protocol, audit) and Milestone 2 (first results) are retained.
 
-## Headline results (rolling origin, 2016Q1 to 2018Q1, 117,869 order lines)
+## Headline results (rolling origin, 2016Q1 to 2018Q1; 117,869 test lines from 44,848 orders)
 | Model | Pooled ROC-AUC |
 |---|---|
 | Majority rate | 0.497 |
 | Shipping-mode rule | 0.726 |
-| Mode x order-hour x payment-type lookup | 0.771 |
-| Logistic regression | 0.739 |
-| Random forest | 0.767 |
-| Gradient boosting | 0.761 |
+| Hand-chosen lookup (keys found on full file; optimistic) | 0.771 |
+| Rule tree (depth chosen inside each training window) | 0.768 |
+| Random forest (tuned) | 0.767 |
+| Gradient boosting (tuned) | 0.765 |
+| Logistic regression (tuned) | 0.740 |
 
-Random splits that do not group order lines inflate AUC to about 0.84 for tree models; splits grouped by order match rolling origin. Full tables are in `results/`.
+Random splits that do not group lines by order inflate AUC of flexible models by about 0.07 to 0.08; order-grouped random splits match rolling origin. Isotonic calibration lowers expected calibration error by about three quarters, but at an assumed cost ratio of 2 the best policy is only about 5.6% cheaper than flagging every order.
 
 ## Data
-DataCo Smart Supply Chain dataset (Constante et al., 2019), https://doi.org/10.17632/8gx2fvg2k6.5
-
-The raw file is **not** stored here. Download it from Mendeley Data, check the license terms, and place it at:
-
-    data/DataCoSupplyChainDataset.csv
-
-(`data/` is git-ignored. The file is latin-1 encoded; the code handles this.)
+DataCo Smart Supply Chain dataset (Constante et al., 2019), https://doi.org/10.17632/8gx2fvg2k6.5. Not stored here; see `data/README.md` for how to obtain it and where to place it.
 
 ## Environment
-Python 3.10 or newer.
+Tested with Python 3.13, scikit-learn 1.9.1, pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2 (Python 3.10+ should work).
 
     python -m venv .venv
     source .venv/bin/activate        # Windows: .venv\Scripts\activate
     pip install -r requirements.txt
 
-## Reproduce
-    python scripts/run_milestone2.py    # about 6 minutes on 2 CPU cores; writes results/*.csv
-    python scripts/make_figures.py      # writes figures/*.png
-    jupyter notebook notebooks/02_milestone2_results.ipynb
+## Reproduce (run from the repository root, in this order)
+    python scripts/run_milestone2.py       # about 6 min on 2 cores: baselines, random-split designs, leakage probes
+    python scripts/run_final.py            # about 11 min: tuning, calibration, rule tree, cost analysis, permutation importance
+    python scripts/final_supplement.py     # calibration contrasts, segment AUC, tree leaves
+    python scripts/make_figures.py         # Milestone 2 figures
+    python scripts/make_final_figures.py   # final-paper figures
+    jupyter notebook notebooks/03_final_results.ipynb
 
-`scripts/run_milestone2.py` also writes `results/rolling_predictions.csv.gz` (row-level predictions). That file is git-ignored and should not be shared until the dataset license has been confirmed.
+The scripts write tables to `results/` and figures to `figures/`. Row-level predictions (`results/*_predictions.csv.gz`) are written by the scripts but are git-ignored and should not be shared until the dataset license has been confirmed.
 
 ## Contents
-- `src/dataco.py`: feature contract, leakage exclusions, pipelines, baselines, metrics.
-- `scripts/run_milestone2.py`: leakage probes, rolling-origin validation, random-split comparisons, bootstrap intervals, reliability and subgroup checks.
-- `scripts/make_figures.py`: report figures.
-- `notebooks/01_exploratory_audit.ipynb`: Milestone 1 data audit.
-- `notebooks/02_milestone2_results.ipynb`: results tables and figures (executed).
-- `results/`: aggregated results tables; `figures/`: PNG figures.
+- `src/dataco.py`: feature contract, leakage exclusions, pipelines, baselines, rule tree, calibration helpers, metrics.
+- `scripts/`: experiments (`run_milestone2.py`, `run_final.py`, `final_supplement.py`) and figure builders.
+- `notebooks/`: `01_exploratory_audit.ipynb` (Milestone 1), `02_milestone2_results.ipynb`, `03_final_results.ipynb` (executed; read the aggregated results).
+- `results/`: aggregated tables (`final_*.csv` are the final-paper results); `figures/`: PNG figures.
+- `manuscript/final_paper.docx`: final paper.
 
-## Method notes
-- Seed 42 for all randomness; time-ordered splits are defined by calendar quarter and are deterministic.
-- All rows of an order stay in the same split (grouped splits). Every order has one outcome across its lines.
-- Preprocessing sits inside scikit-learn pipelines fitted on training rows only.
-- Excluded fields: actual shipping days, shipping date, delivery status, order status (post-placement); sales, order item total, sales per customer (exact functions of price, quantity, discount); profit fields (cost basis undocumented); identifiers and personal fields.
-- The lookup baseline's structure (noon cut-off, payment type) was identified by exploring the full file, so its comparison with the models is optimistic. The final study will select it inside training windows.
+## Method notes and known limitations
+- Seed 42 for all randomness. Time-ordered splits are defined by calendar quarter and are deterministic. No nondeterminism was identified (random forest uses `n_jobs=2` with a fixed seed).
+- All rows of an order stay together in every split; every order has one outcome across its lines.
+- Preprocessing sits inside scikit-learn pipelines fitted on training rows only. Tuning and calibration use the last 25% (by order timestamp) of each training window.
+- Excluded fields: actual shipping days, shipping date, delivery status, order status (post-placement); sales, order item total, sales per customer (exact functions of price, quantity, discount); profit fields (undocumented cost basis); identifiers and personal fields.
+- The hand-chosen lookup's keys (noon cut-off, payment type) were found by exploring the full file, so its comparison is optimistic; the rule tree selects its structure inside each window.
+- The data look rule-generated (some cells are deterministic) and may be synthetic; one company; the cost ratio is assumed.
 
 ## Contribution
 Individual project by Koushik Dutta.
