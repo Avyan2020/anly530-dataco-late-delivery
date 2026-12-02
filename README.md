@@ -20,6 +20,27 @@
 
 Random splits that do not group lines by order inflate AUC of flexible models by about 0.07 to 0.08; order-grouped random splits match rolling origin. Isotonic calibration lowers expected calibration error by about three quarters, but at an assumed cost ratio of 2 the best policy is only about 5.6% cheaper than flagging every order.
 
+## Key figures
+**Rolling-origin ROC-AUC by test quarter**
+
+![Rolling-origin ROC-AUC by test quarter](figures/fig7_rolling_final.png)
+
+**Random versus time-ordered validation**
+
+![Pooled ROC-AUC under three validation designs](figures/fig2_validation_designs.png)
+
+**What drives predictions (permutation importance on held-out quarters)**
+
+![Permutation importance](figures/fig6_permutation_importance.png)
+
+**Calibration before and after**
+
+![Reliability before and after calibration](figures/fig4_calibration.png)
+
+**Expected cost against flagging threshold (cost ratio 2)**
+
+![Cost curve](figures/fig5_cost_curve.png)
+
 ## Data
 DataCo Smart Supply Chain dataset (Constante et al., 2019), https://doi.org/10.17632/8gx2fvg2k6.5. Not stored here; see `data/README.md` for how to obtain it and where to place it.
 
